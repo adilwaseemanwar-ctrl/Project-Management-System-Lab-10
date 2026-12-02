@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "..\\Hospital_Management_System_Lab10_API.slnx",
+    "projects": [
+      "Hospital_Management_System_Lab10_API\\Hospital_Management_System_Lab10_API.csproj"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+@Hospital_Management_System_Lab10_API_HostAddress = https://localhost:7211
+
+### Get all patients
+GET {{Hospital_Management_System_Lab10_API_HostAddress}}/api/patients
+Accept: application/json
+
+### Get patient by ID
+GET {{Hospital_Management_System_Lab10_API_HostAddress}}/api/patients/1
+Accept: application/json
+
+### Add patient
+POST {{Hospital_Management_System_Lab10_API_HostAddress}}/api/patients
+Content-Type: application/json
+
+{
+  "patientName": "Ahmed Ali",
+  "patientNumber": "P-001",
+  "doctorName": "Dr. Ahmed",
+  "visitDate": "2026-12-01",
+  "treatmentStatus": "Admitted"
+}
+
+### Update patient
+PUT {{Hospital_Management_System_Lab10_API_HostAddress}}/api/patients/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "patientName": "Ahmed Ali",
+  "patientNumber": "P-001",
+  "doctorName": "Dr. Ahmed",
+  "visitDate": "2026-12-01",
+  "treatmentStatus": "Discharged"
+}
+
+### Delete patient
+DELETE {{Hospital_Management_System_Lab10_API_HostAddress}}/api/patients/1
